@@ -69,8 +69,8 @@ in
      openssh = {
        enable = true;	
        settings = {
-           PasswordAuthentication = false;
-           PermitRootLogin = "no";
+          # PasswordAuthentication = false;
+         #  PermitRootLogin = "no";
          #  ports = [ 22 ];
        };
      };
@@ -216,10 +216,11 @@ in
      	    ".ssh"
      	    ".config"
      	    "nixos-server-config"
+     	    ".local"
      	  ];
      	   files = [
      	     ".bash_history"
-     	     ".git-credentials"
+			 ".git-credentials"
      	   ];		
      	};
      };
